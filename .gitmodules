@@ -1,0 +1,6 @@
+[submodule "upstream/OuterTune"]
+	path = upstream/OuterTune
+	url = https://github.com/OuterTune/OuterTune.git
+[submodule "upstream/SaavnMp3-Android"]
+	path = upstream/SaavnMp3-Android
+	url = https://github.com/Harshshah6/SaavnMp3-Android.git
